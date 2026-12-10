@@ -13,7 +13,6 @@ import { CategoryPage } from './pages/CategoryPage';
 import { ContactsPage } from './pages/ContactsPage';
 import { HomePage } from './pages/HomePage';
 import { OrderPage } from './pages/OrderPage';
-import { ProductPage } from './pages/ProductPage';
 import {
   calculateDiscount,
   calculateFinalPrice,
@@ -52,7 +51,10 @@ export function App() {
                     <Route path="/" element={<HomePage />} />
                     <Route path="/catalog" element={<CatalogPage />} />
                     <Route path="/category" element={<CategoryPage />} />
-                    <Route path="/product" element={<ProductPage />} />
+                    <Route
+                      path="/product"
+                      element={<Navigate to="/category#featured-product" replace />}
+                    />
                     <Route path="/order" element={<OrderPage />} />
                     <Route path="/contacts" element={<ContactsPage />} />
                     <Route path="/account" element={<AccountPage />} />
@@ -60,7 +62,10 @@ export function App() {
                     <Route path="/index.html" element={<Navigate to="/" replace />} />
                     <Route path="/catalog.html" element={<Navigate to="/catalog" replace />} />
                     <Route path="/category.html" element={<Navigate to="/category" replace />} />
-                    <Route path="/product.html" element={<Navigate to="/product" replace />} />
+                    <Route
+                      path="/product.html"
+                      element={<Navigate to="/category#featured-product" replace />}
+                    />
                     <Route path="/order.html" element={<Navigate to="/order" replace />} />
                     <Route path="/contacts.html" element={<Navigate to="/contacts" replace />} />
                     <Route path="*" element={<Navigate to="/" replace />} />

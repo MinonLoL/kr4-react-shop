@@ -9,7 +9,7 @@ import { ResponsivePicture } from './ResponsivePicture';
 export function ProductCard({
   item,
   actionMode = 'cart',
-  secondaryTo = '/product',
+  secondaryTo = '/category#featured-product',
   secondaryLabel = 'Подробнее',
   linkCategory = true,
   showFavorite = true,

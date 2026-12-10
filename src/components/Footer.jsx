@@ -4,7 +4,6 @@ const FOOTER_NAV = [
   { to: '/', label: 'Главная', end: true },
   { to: '/catalog', label: 'Каталог' },
   { to: '/category', label: 'Engineering' },
-  { to: '/product', label: 'Сборник' },
   { to: '/order', label: 'Заявка' },
   { to: '/contacts', label: 'Контакты' },
   { to: '/account', label: 'Кабинет' },
